@@ -3,6 +3,7 @@ console.log("Hello, JavaScript!");
 
 
 // -- VARIABLES
+// let - local, var - global
 let number = 10;
 let float = 3.14;
 let str = "John";
