@@ -13,6 +13,10 @@ let undef;               // undefined
 let array = [1, 2, 3];
 
 
+// -- imput output
+let test = +prompt()
+alert(test)
+
 // -- OPERATORS
 let x = 10;
 let sum = 5 + 3;
